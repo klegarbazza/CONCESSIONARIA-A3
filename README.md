@@ -45,6 +45,7 @@ Projeto desenvolvido em grupo como atividade acadêmica do curso de Ciência da 
 - Pedro Henrique
 - Mateus Santos
 - Miguel Lopes
+- Cauã Davi
 - Arthur Laurentis
 - Arthur Bernardes
 - Marano Marques
