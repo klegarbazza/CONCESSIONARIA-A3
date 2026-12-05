@@ -5,6 +5,8 @@ Sistema desenvolvido como projeto acadêmico durante a graduação em Ciência d
 
 A aplicação permite visualizar e pesquisar veículos disponíveis, consultar informações sobre os automóveis e realizar simulações de financiamento.
 
+Todo o projeto foi feito em apenas um arquivo main.cpp, fizemos as funções fora da main e fizemos a implementação delas na main.
+
 ## 📌 Funcionalidades
 
 - **Gerenciamento de veículos:** cadastro e visualização dos veículos disponíveis.
@@ -23,14 +25,19 @@ A aplicação permite visualizar e pesquisar veículos disponíveis, consultar i
 
 Imagens da aplicação em funcionamento:
 
-*Adicione aqui capturas de tela do sistema.*
+<p align="center">
+  <img src="imgs/linkpost1.png" width="600">
+</p>
+<p align="center">
+  <img src="imgs/linkpost2.png" width="600">
+</p>
 
 ## ▶️ Como executar
 
 1. Clone este repositório:
 
    ```bash
-   git clone URL_DO_REPOSITORIO
+   git clone https://github.com/klegarbazza/CONCESSIONARIA-A3.git
    ```
 
 2. Abra o projeto no Code::Blocks ou em outra IDE compatível com C++.
